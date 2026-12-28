@@ -1,5 +1,5 @@
 ---
-"premium-calc": minor
+"premium-calc": patch
 ---
 
-Temp commit
+Publish releases from GitHub Actions with npm provenance.
