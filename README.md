@@ -1,5 +1,7 @@
 # premium-calc
 
+[![npm](https://img.shields.io/npm/v/premium-calc)](https://www.npmjs.com/package/premium-calc) [![license](https://img.shields.io/npm/l/premium-calc)](https://github.com/neerajroshan6/premium-calc/blob/main/LICENSE) [![node](https://img.shields.io/node/v/premium-calc)](https://www.npmjs.com/package/premium-calc) [![GitHub](https://img.shields.io/badge/GitHub-neerajroshan6%2Fpremium--calc-181717?logo=github)](https://github.com/neerajroshan6/premium-calc)
+
 A pure-function engine for insurance premiums. It covers age-band rating, sum insured, loadings and discounts, GST, mid-term refunds and loan-linked (credit-life) cover. No I/O and no runtime dependencies.
 
 ```sh
