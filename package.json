@@ -46,5 +46,14 @@
     "emi",
     "pro-rata",
     "india"
-  ]
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/neerajroshan6/premium-calc.git"
+  },
+  "homepage": "https://github.com/neerajroshan6/premium-calc#readme",
+  "bugs": {
+    "url": "https://github.com/neerajroshan6/premium-calc/issues"
+  },
+  "author": "neerajroshan6"
 }
