@@ -82,6 +82,14 @@ Invalid input throws `PremiumError` with a stable `code`: `INVALID_DATE`, `INVAL
 
 Family floater rating, multi-year policy discounts, stamp duty, free-look deductions and medical-cost recovery. Pricing must follow the product's IRDAI-filed rates. This engine applies whatever table you pass and does not check it against a filing.
 
+## Releasing
+
+Releases run from GitHub Actions with [changesets](https://github.com/changesets/changesets) and npm trusted publishing. Nobody publishes from a laptop, and there is no npm token in the repo.
+
+1. With your change, run `npx changeset`, pick patch, minor or major, describe the change, and commit the generated file.
+2. On push to `main`, the Release workflow opens or updates a "chore: version packages" PR with the version bump and CHANGELOG entry.
+3. Merging that PR publishes to npm with provenance and creates a GitHub release.
+
 ## License
 
 MIT
