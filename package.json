@@ -1,6 +1,6 @@
 {
   "name": "premium-calc",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Pure-function insurance premium engine: age bands, sum insured, GST, pro-rata refunds and loan-linked cover.",
   "license": "MIT",
   "type": "module",
